@@ -6,7 +6,7 @@
 - 🤔  I’m looking for help with ... AWS DB Cert
 - 💬  Ask me about
   - PWA
-  - Ionic & [Ionic Utah](https://meetup.com/Ionic-Utah)
+  - Ionic & Capacitor
   - Vue
   - React/MUI
   - AngularJS/Angular
